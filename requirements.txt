@@ -1,0 +1,28 @@
+
+# RAG and LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Vector Database
+chromadb
+
+# Embeddings
+sentence-transformers
+numpy
+scikit-learn
+
+# PDF Document Loading
+pymupdf
+pypdf
+
+# LLM Integration
+langchain-groq
+
+# Environment Variables
+python-dotenv
+
+# Backend API
+fastapi
+uvicorn

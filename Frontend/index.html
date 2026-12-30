@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080f1e">
+
+    <title>NICO | Travel Knowledge Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NICO INTRO ================= -->
+
+    <div class="intro-screen" id="intro-screen">
+
+        <div class="intro-stars"></div>
+
+        <div class="intro-content">
+
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+
+            <div class="intro-tag">AN INTELLIGENT TRAVEL EXPERIENCE</div>
+
+            <h1 class="intro-logo">NICO</h1>
+
+            <div class="intro-divider"></div>
+
+            <h2 class="intro-presents">P R E S E N T S</h2>
+
+            <p class="intro-subtitle">
+                TRAVEL KNOWLEDGE ASSISTANT
+            </p>
+
+            <div class="intro-bottom">
+                EXPLORE. DISCOVER. EXPERIENCE.
+            </div>
+
+        </div>
+
+        <div class="intro-corner intro-corner-left">NICO STUDIO</div>
+        <div class="intro-corner intro-corner-right">EST. 2026</div>
+
+    </div>
+
+
+    <!-- ================= MAIN APPLICATION ================= -->
+
+    <div class="app">
+
+        <header class="topbar">
+
+            <div class="brand">
+
+                <div class="logo">N</div>
+
+                <div class="brand-text">
+                    <h1>NICO <span>TRAVEL AI</span></h1>
+                    <p>Your intelligent guide to Pakistan</p>
+                </div>
+
+            </div>
+
+            <div class="header-right">
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    AI ASSISTANT
+                </div>
+
+                <button id="clear-chat" class="clear-button">
+                    <span>↻</span> Clear Chat
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <main class="chat-container">
+
+            <section class="hero">
+
+                <div class="hero-label">
+                    <span class="hero-line"></span>
+                    YOUR JOURNEY STARTS HERE
+                </div>
+
+                <h2>
+                    Discover Pakistan.<br>
+                    <span>One question at a time.</span>
+                </h2>
+
+                <p>
+                    Explore destinations, discover hidden places,
+                    find local experiences and plan your next adventure.
+                </p>
+
+            </section>
+
+
+            <!-- CHAT MESSAGES -->
+
+            <section id="messages" class="messages">
+
+                <div class="welcome-card" id="welcome-card">
+
+                    <div class="welcome-heading">
+                        <div class="welcome-icon">✦</div>
+                        <div>
+                            <h3>Where shall we go?</h3>
+                            <p>Choose a suggestion or ask me anything.</p>
+                        </div>
+                    </div>
+
+                    <div class="suggestions">
+
+                        <button class="suggestion"
+                            data-question="What are the best places to visit in Hunza?">
+                            <span class="suggestion-icon">⛰</span>
+                            <span>
+                                <strong>Explore Hunza</strong>
+                                <small>Best places to visit</small>
+                            </span>
+                            <span class="suggestion-arrow">↗</span>
+                        </button>
+
+                        <button class="suggestion"
+                            data-question="What is the best time to visit Skardu?">
+                            <span class="suggestion-icon">☀</span>
+                            <span>
+                                <strong>Visit Skardu</strong>
+                                <small>Best season to travel</small>
+                            </span>
+                            <span class="suggestion-arrow">↗</span>
+                        </button>
+
+                        <button class="suggestion"
+                            data-question="What local food should I try in Swat?">
+                            <span class="suggestion-icon">🍃</span>
+                            <span>
+                                <strong>Discover Swat</strong>
+                                <small>Local food and experiences</small>
+                            </span>
+                            <span class="suggestion-arrow">↗</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- INPUT AREA -->
+
+            <div class="input-area">
+
+                <form id="chat-form">
+
+                    <textarea
+                        id="message-input"
+                        placeholder="Ask NICO about your next adventure..."
+                        rows="1"
+                        maxlength="4000"
+                        required>
+                    </textarea>
+
+                    <button type="submit" id="send-button">
+                        <span>Send</span>
+                        <span class="send-icon">➤</span>
+                    </button>
+
+                </form>
+
+                <div class="input-footer">
+                    <span>↵ Enter to send · Shift + Enter for new line</span>
+                    <span>POWERED BY NICO AI</span>
+                </div>
+
+            </div>
+
+            <footer class="footer-note">
+                <span class="footer-dot"></span>
+                Travel Knowledge Assistant · Pakistan
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
